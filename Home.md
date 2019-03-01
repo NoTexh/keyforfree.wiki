@@ -18,6 +18,6 @@
       Password   = root
       JtaManaged = false
 </Resource>
-´´´
+```
 
 ### Anschließend in der Datenbank ein Schema mit dem Namen "keyforfree" erstellen und die in dem Projekt beiliegende CSV-Datei in der Tabelle "games" importieren.
