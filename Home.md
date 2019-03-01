@@ -20,4 +20,6 @@
 </Resource>
 ```
 
-### Anschließend in der Datenbank ein Schema mit dem Namen "keyforfree" erstellen und die in dem Projekt beiliegende CSV-Datei in der Tabelle "games" importieren.
+### Anschließend in der Datenbank ein Schema mit dem Namen "keyforfree" erstellen und die in dem Projekt unter resources (NetBeans-Hierarchie: OtherSources -> src/main/resources -> db-csv -> games.csv) beiliegende CSV-Datei in einer gleichnamigen Tabelle importieren.
+
+In Zukunft wird die games.csv in mehrere CSVs unterteilt um eine logischere Datenbankhaltung zu realisieren
