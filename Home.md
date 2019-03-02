@@ -30,4 +30,4 @@ In Zukunft wird die games.csv in mehrere CSVs unterteilt um eine logischere Date
 
 ***
 
-* In den TomEE Server muss nun noch die JDBC Lib eingebunden werden um den zugehörigen Driver benutzten zu können und um einen DB Zugriff zu haben (NetBeans-Hierarchie: OtherSources -> src/main/resources -> jdbc)
+* In den TomEE Server muss unter "lib" noch die JDBC Lib eingebunden werden, um den zugehörigen Driver benutzen zu können. Die JAR-Datei ist im Projekt enthalten. (NetBeans-Hierarchie: OtherSources -> src/main/resources -> jdbc)
