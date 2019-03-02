@@ -1,6 +1,8 @@
 ## Einstellungen für die MySQL-DB:
 
-### In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
+* In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
+
+***
 
 ```
 <Resource id="MySQL-Database-Managed" type="javax.sql.DataSource">
@@ -20,6 +22,12 @@
 </Resource>
 ```
 
-### Anschließend in der Datenbank ein Schema mit dem Namen "keyforfree" erstellen und die in dem Projekt unter resources (NetBeans-Hierarchie: OtherSources -> src/main/resources -> db-csv -> games.csv) beiliegende CSV-Datei in einer gleichnamigen Tabelle importieren.
+***
+
+* Anschließend in der Datenbank ein Schema mit dem Namen "keyforfree" erstellen und die in dem Projekt unter resources (NetBeans-Hierarchie: OtherSources -> src/main/resources -> db-csv -> games.csv) beiliegende CSV-Datei in einer gleichnamigen Tabelle importieren.
 
 In Zukunft wird die games.csv in mehrere CSVs unterteilt um eine logischere Datenbankhaltung zu realisieren
+
+***
+
+* In den TomEE Server muss nun noch die JDBC Lib eingebunden werden um den zugehörigen Driver benutzten zu können und um einen DB Zugriff zu haben (NetBeans-Hierarchie: OtherSources -> src/main/resources -> jdbc)
