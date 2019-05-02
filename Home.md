@@ -5,9 +5,20 @@
 * MySQL Datenbank - https://dev.mysql.com/downloads/installer/
 * TomEE Applikationsserver
 
+## Installation von Netbeans
+* JDK installieren (JAVA_HOME und Path)
+* Netbeans installieren
+* JDK-Pfad im Netbeans-Ordner unter etc -> netbeans.conf angeben
 ## Einrichten der Entwicklungsumgebung:
+### benötigte Plugins installieren
+* Tools -> Plugins -> Settings -> NetBeans 8.2 Plugin Portal anhaken
+* Unter Installed Java Web and EE, Java SE anhaken
+### TomEE-Server registrieren
+* Unter Tools -> Server -> Add Server...
+### KeyForFree-Projekt Öffnen
+
+Bei weiteren Problemen kann folgendes Tutorial zu Rate gezogen werden:
 https://www.wpvs.de/software/#1
-```Unter Umständen muss das JDK in Netbeans manuell eingetragen werden damit alle Plugins aktiviert werden können```
 
 ## Installation der Datenbank
 * Installer ausführen
