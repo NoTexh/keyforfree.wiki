@@ -7,6 +7,7 @@
 
 ## Einrichten der Entwicklungsumgebung:
 https://www.wpvs.de/software/#1
+´´´Unter Umständen muss das JDK in Netbeans manuell eingetragen werden damit alle Plugins aktiviert werden können´´´
 
 ## Installation der Datenbank
 * Installer ausführen
