@@ -14,6 +14,11 @@ https://www.wpvs.de/software/#1
 * Unter MySQL Servers den Server installieren
 * Unter Applications die MySQL Workbench installieren
 * Unter MySQL Connectors den Connector/J installieren
+* Restliche Einstellungen so lassen. Bei Accounts und Roles als Passwort "root" wählen
+* Restliche Einstellungen so lassen.
+
+## Einrichten der Datenbank
+* Schema mit dem Namen "keyforfree" erstellen ```CREATE SCHEMA `keyforfree` ``` ;
 
 ## Einstellungen für die MySQL-DB:
 
