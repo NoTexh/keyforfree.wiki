@@ -19,6 +19,7 @@ https://www.wpvs.de/software/#1
 
 ## Einrichten der Datenbank
 * Schema mit dem Namen "keyforfree" erstellen ```CREATE SCHEMA `keyforfree` ``` ;
+* Vorhandene CSV-Dateien in dem KeyForFree-Projekt keyforfree\src\main\resources\db-csv importieren (In dem Schema rechtsklick auf Tables -> Data Table Import Wizard)
 
 ## Einstellungen für die MySQL-DB:
 
