@@ -1,7 +1,19 @@
 ## Benötigte Software
-* Netbeans IDE
-* MySQL Datenbank
+* JDK
+* Maven
+* Netbeans IDE - https://netbeans.apache.org/download/nb110/nb110.html
+* MySQL Datenbank - https://dev.mysql.com/downloads/installer/
 * TomEE Applikationsserver
+
+## Einrichten der Entwicklungsumgebung:
+https://www.wpvs.de/software/#1
+
+## Installation der Datenbank
+* Installer ausführen
+* Custom-Installation auswählen
+* Unter MySQL Servers den Server installieren
+* Unter Applications die MySQL Workbench installieren
+* Unter MySQL Connectors den Connector/J installieren
 
 ## Einstellungen für die MySQL-DB:
 
