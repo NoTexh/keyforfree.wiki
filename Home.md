@@ -15,35 +15,12 @@
 * Netbeans in gewünschtem Pfad installieren
 * JDK-Pfad im Netbeans-Ordner unter etc/netbeans.conf angeben (relativ weit unten)
 
-***
-
 ## Einrichten der Entwicklungsumgebung:
 ### benötigte Plugins installieren
 * Tools -> Plugins -> Settings -> NetBeans 8.2 Plugin Portal anhaken
 * Unter Installed Java Web and EE, Java SE anhaken
 ### TomEE-Server registrieren
 * Unter Tools -> Server -> Add Server...
-* In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
-***
-```
-<Resource id="MySQL-Database-Managed" type="javax.sql.DataSource">
-      JdbcDriver = com.mysql.cj.jdbc.Driver
-      JdbcUrl    = jdbc:mysql://localhost:3306/keyforfree?serverTimezone=UTC
-      UserName   = root
-      Password   = root
-      JtaManaged = true
-</Resource>
-	
-<Resource id="MySQL-Database-Unmanaged" type="javax.sql.DataSource">
-      JdbcDriver = com.mysql.cj.jdbc.Driver
-      JdbcUrl    = jdbc:mysql://localhost:3306/keyforfree?serverTimezone=UTC
-      UserName   = root
-      Password   = root
-      JtaManaged = false
-</Resource>
-```
-***
-* In den TomEE Server muss unter "lib" noch die JDBC Lib eingebunden werden, um den zugehörigen Driver benutzen zu können. Die JAR-Datei ist im Projekt enthalten. (NetBeans-Hierarchie: OtherSources -> src/main/resources -> jdbc)
 
 ### KeyForFree-Projekt Öffnen
 
@@ -86,3 +63,26 @@ ADD PRIMARY KEY (`REQ_ID`),
 ADD UNIQUE INDEX `REQ_ID_UNIQUE` (`REQ_ID` ASC) VISIBLE;
 ;
 ```
+
+## TomEE-Applikationserver einrichten
+* In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
+***
+```
+<Resource id="MySQL-Database-Managed" type="javax.sql.DataSource">
+      JdbcDriver = com.mysql.cj.jdbc.Driver
+      JdbcUrl    = jdbc:mysql://localhost:3306/keyforfree?serverTimezone=UTC
+      UserName   = root
+      Password   = root
+      JtaManaged = true
+</Resource>
+	
+<Resource id="MySQL-Database-Unmanaged" type="javax.sql.DataSource">
+      JdbcDriver = com.mysql.cj.jdbc.Driver
+      JdbcUrl    = jdbc:mysql://localhost:3306/keyforfree?serverTimezone=UTC
+      UserName   = root
+      Password   = root
+      JtaManaged = false
+</Resource>
+```
+***
+* In den TomEE Server muss unter "lib" noch die JDBC Lib eingebunden werden, um den zugehörigen Driver benutzen zu können. Die JAR-Datei ist im Projekt enthalten. (NetBeans-Hierarchie: OtherSources -> src/main/resources -> jdbc)
