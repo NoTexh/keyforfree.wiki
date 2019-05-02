@@ -6,12 +6,17 @@
 * MySQL Datenbank - https://dev.mysql.com/downloads/installer/
 * TomEE Applikationsserver - https://www.apache.org/dyn/closer.cgi/tomee/tomee-8.0.0-M2/apache-tomee-8.0.0-M2-plume.zip
 
-***
+## Installation von JDK
+* Neue Variable mit dem Namen JAVA_HOME anlegen
+* Der Wert der Variable muss dem Pfad zum JDK-Ordner entsprechen
+* Umgebungsvariable Path um den Pfad zum bin-Ordner im JDK-Ordner erweitern
 
 ## Installation von Netbeans
-* JDK installieren (JAVA_HOME und Path)
-* Netbeans installieren
-* JDK-Pfad im Netbeans-Ordner unter etc -> netbeans.conf angeben
+* Netbeans in gewünschtem Pfad installieren
+* JDK-Pfad im Netbeans-Ordner unter etc/netbeans.conf angeben (relativ weit unten)
+
+***
+
 ## Einrichten der Entwicklungsumgebung:
 ### benötigte Plugins installieren
 * Tools -> Plugins -> Settings -> NetBeans 8.2 Plugin Portal anhaken
