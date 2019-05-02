@@ -15,30 +15,8 @@
 * Unter Installed Java Web and EE, Java SE anhaken
 ### TomEE-Server registrieren
 * Unter Tools -> Server -> Add Server...
-### KeyForFree-Projekt Öffnen
-
-Bei weiteren Problemen kann folgendes Tutorial zu Rate gezogen werden:
-https://www.wpvs.de/software/#1
-
-## Installation der Datenbank
-* Installer ausführen
-* Custom-Installation auswählen
-* Unter MySQL Servers den Server installieren
-* Unter Applications die MySQL Workbench installieren
-* Unter MySQL Connectors den Connector/J installieren
-* Restliche Einstellungen so lassen. Bei Accounts und Roles als Passwort "root" wählen
-* Restliche Einstellungen so lassen.
-
-## Einrichten der Datenbank
-* Schema mit dem Namen "keyforfree" erstellen ```CREATE SCHEMA `keyforfree` ``` ;
-* Vorhandene CSV-Dateien in dem KeyForFree-Projekt keyforfree\src\main\resources\db-csv importieren (In dem Schema rechtsklick auf Tables -> Data Table Import Wizard)
-
-## Einstellungen für die MySQL-DB:
-
 * In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
-
 ***
-
 ```
 <Resource id="MySQL-Database-Managed" type="javax.sql.DataSource">
       JdbcDriver = com.mysql.cj.jdbc.Driver
@@ -56,13 +34,47 @@ https://www.wpvs.de/software/#1
       JtaManaged = false
 </Resource>
 ```
-
 ***
-
-* Anschließend in der Datenbank ein Schema mit dem Namen "keyforfree" erstellen und die in dem Projekt unter resources (NetBeans-Hierarchie: OtherSources -> src/main/resources -> db-csv -> games.csv) beiliegende CSV-Datei in einer gleichnamigen Tabelle importieren.
-
-In Zukunft wird die games.csv in mehrere CSVs unterteilt um eine logischere Datenbankhaltung zu realisieren
-
-***
-
 * In den TomEE Server muss unter "lib" noch die JDBC Lib eingebunden werden, um den zugehörigen Driver benutzen zu können. Die JAR-Datei ist im Projekt enthalten. (NetBeans-Hierarchie: OtherSources -> src/main/resources -> jdbc)
+
+### KeyForFree-Projekt Öffnen
+
+Bei weiteren Problemen kann folgendes Tutorial zu Rate gezogen werden:
+***
+https://www.wpvs.de/software/#1
+
+## Installation der Datenbank
+* Installer ausführen
+* Custom-Installation auswählen
+* Unter MySQL Servers den Server installieren
+* Unter Applications die MySQL Workbench installieren
+* Unter MySQL Connectors den Connector/J installieren
+* Restliche Einstellungen so lassen. Bei Accounts und Roles als Passwort "root" wählen
+* Restliche Einstellungen so lassen.
+
+## Einrichten der Datenbank
+* Schema mit dem Namen "keyforfree" erstellen ```CREATE SCHEMA `keyforfree` ``` ;
+* Vorhandene CSV-Dateien in dem KeyForFree-Projekt keyforfree\src\main\resources\db-csv importieren (In dem Schema rechtsklick auf Tables -> Data Table Import Wizard)
+* Nachdem alle Tabellen importiert wurden (insgesamt 4) folgenden SQL-Code ausführen:
+```
+ALTER TABLE `keyforfree`.`category` 
+CHANGE COLUMN `CATEGORY_ID` `CATEGORY_ID` INT(11) NOT NULL ,
+ADD PRIMARY KEY (`CATEGORY_ID`),
+ADD UNIQUE INDEX `CATEGORY_ID_UNIQUE` (`CATEGORY_ID` ASC) VISIBLE;
+;
+ALTER TABLE `keyforfree`.`games` 
+CHANGE COLUMN `GAME_ID` `GAME_ID` INT(11) NOT NULL ,
+ADD PRIMARY KEY (`GAME_ID`),
+ADD UNIQUE INDEX `GAME_ID_UNIQUE` (`GAME_ID` ASC) VISIBLE;
+;
+ALTER TABLE `keyforfree`.`genre` 
+CHANGE COLUMN `GENRE_ID` `GENRE_ID` INT(11) NOT NULL ,
+ADD PRIMARY KEY (`GENRE_ID`),
+ADD UNIQUE INDEX `GENRE_ID_UNIQUE` (`GENRE_ID` ASC) VISIBLE;
+;
+ALTER TABLE `keyforfree`.`requirements` 
+CHANGE COLUMN `REQ_ID` `REQ_ID` INT(11) NOT NULL ,
+ADD PRIMARY KEY (`REQ_ID`),
+ADD UNIQUE INDEX `REQ_ID_UNIQUE` (`REQ_ID` ASC) VISIBLE;
+;
+```
