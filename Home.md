@@ -16,16 +16,18 @@
 * JDK-Pfad im Netbeans-Ordner unter etc/netbeans.conf angeben (relativ weit unten)
 
 ## Einrichten der Entwicklungsumgebung:
+### Netzwerkeinstellungen
+* Tools -> Options -> General unter Proxy Settings: No Proxy
 ### benötigte Plugins installieren
 * Tools -> Plugins -> Settings -> NetBeans 8.2 Plugin Portal anhaken
 * Unter Installed Java Web and EE, Java SE anhaken
 ### TomEE-Server registrieren
 * Unter Tools -> Server -> Add Server...
+* Den zuvor heruntergeladenen Server hinzufügen
 
 ### KeyForFree-Projekt Öffnen
 
 Bei weiteren Problemen kann folgendes Tutorial zu Rate gezogen werden:
-***
 https://www.wpvs.de/software/#1
 
 ## Installation der Datenbank
@@ -40,7 +42,7 @@ https://www.wpvs.de/software/#1
 ## Einrichten der Datenbank
 * Schema mit dem Namen "keyforfree" erstellen ```CREATE SCHEMA `keyforfree` ``` ;
 * Vorhandene CSV-Dateien in dem KeyForFree-Projekt keyforfree\src\main\resources\db-csv importieren (In dem Schema rechtsklick auf Tables -> Data Table Import Wizard)
-* Nachdem alle Tabellen importiert wurden (insgesamt 4) folgenden SQL-Code ausführen:
+* Nachdem alle Tabellen importiert wurden (insgesamt 4), folgenden SQL-Code ausführen:
 ```
 ALTER TABLE `keyforfree`.`category` 
 CHANGE COLUMN `CATEGORY_ID` `CATEGORY_ID` INT(11) NOT NULL ,
@@ -64,7 +66,7 @@ ADD UNIQUE INDEX `REQ_ID_UNIQUE` (`REQ_ID` ASC) VISIBLE;
 ;
 ```
 
-## TomEE-Applikationserver einrichten
+## TomEE-Applikationsserver einrichten
 * In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
 ***
 ```
