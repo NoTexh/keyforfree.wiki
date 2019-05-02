@@ -1,3 +1,8 @@
+## Benötigte Software
+* Netbeans IDE
+* MySQL Datenbank
+* TomEE Applikationsserver
+
 ## Einstellungen für die MySQL-DB:
 
 * In dem TomEE-Server unter conf -> tomee.xml folgenden Code eintragen:
