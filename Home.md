@@ -1,9 +1,12 @@
+# Installationsanleitung
+
 ## Benötigte Software
-* JDK
-* Maven
+* JDK - https://jdk.java.net/12/
 * Netbeans IDE - https://netbeans.apache.org/download/nb110/nb110.html
 * MySQL Datenbank - https://dev.mysql.com/downloads/installer/
-* TomEE Applikationsserver
+* TomEE Applikationsserver - https://www.apache.org/dyn/closer.cgi/tomee/tomee-8.0.0-M2/apache-tomee-8.0.0-M2-plume.zip
+
+***
 
 ## Installation von Netbeans
 * JDK installieren (JAVA_HOME und Path)
