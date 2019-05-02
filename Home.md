@@ -24,6 +24,11 @@
 ### TomEE-Server registrieren
 * Unter Tools -> Server -> Add Server...
 * Den zuvor heruntergeladenen Server hinzufügen
+### PDF-Ordner erstellen
+* Unter C: einen Ordner mit dem Namen keyforfree anlegen
+* In diesem dann einen Ordner mit dem Namen res anlegen
+* In den res-Ordner die Ordner template und output aus dem Projektverzeichnis einfügen (keyforfree\src\main\resources\...)
+
 
 ### KeyForFree-Projekt Öffnen
 
